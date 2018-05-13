@@ -3,13 +3,14 @@ We use the geocoder service from google with an API key.
 Limitaions: 2500 request ervery day and 5 requests per second
 Uses SSL
 # Routes
-##API
+## API
 We have two routes for the API
 * api/hospital - returns a json with all hospitals, their locations and all attribute of the latest year
 * api/attributeTypes - returns a json with two arrays: one with all numeric attribute types and the other with all string attribute types
 ## API JSONs
 ###api/hospitals
-`[{
+```
+[{
 id: "1"
 name: "Inselspital"
 streetAndNumber: "Freiburgstrasse 8"
@@ -28,9 +29,11 @@ hospital_attributes: {
 	code: "KT"
 	year: "2016"
 	value: "BE"}
-}]`
-###api/attributeTypes
-`[{
+}]
+```
+### api/attributeTypes
+```
+[{
 attribute_types_string: {
 	code: "KT"
 	category: "string"
@@ -43,22 +46,23 @@ attribute_types_number: {
 	nameDE: "Anzahl Operationssäle"
 	nameFR: "Nombre de salles d’opération"
 	nameIT: "Sale operatorie"}
-}]`
-##Uploads
+}]
+```
+## Uploads
 * uploads/index - 
 * uploads/new -
 * uploads/create -
 * uploads/destroy -
-##Parse
+## Parse
 * parsers/index - 
 * parsers/details?upload_id= - Shows all sheets of a excel file as links to upload it to the database
 * parsers/parse?upload_id=&sheet= - Uploads the sheet into database
-##AttributeTypes
+## AttributeTypes
 * attribute_types/index -
 * attribute_types/new -
 * attribute_types/parse -
-#Models
-##Hospital
+# Models
+## Hospital
 * name - string
 * streetAndNumber - string
 * zipCodeAndCity - string
@@ -66,7 +70,7 @@ attribute_types_number: {
 * longitude - float
 * created_at - datetime
 * updated_at - datetime
-##HospitalLocation
+## HospitalLocation
 * name - string
 * kanton - string
 * streetAndNumber - string
@@ -77,14 +81,14 @@ attribute_types_number: {
 * hospital_id - integer: to connect with the hospital
 * created_at - datetime
 * updated_at - datetime
-##HospitalAttribute
+## HospitalAttribute
 * code - string
 * year - integer
 * value - string
 * hospital_id - integer: to connect with hospital
 * created_at - datetime
 * updated_at - datetime
-##AttributeType
+## AttributeType
 * code - string
 * category - string: if numeric or string, has to be "string" or "number"
 * nameDE - string
@@ -92,7 +96,7 @@ attribute_types_number: {
 * nameIT - string
 * created_at - datetime
 * updated_at - datetime
-##Upload
+## Upload
 * name - string
 * attachment - string: 
 * created_at - datetime
