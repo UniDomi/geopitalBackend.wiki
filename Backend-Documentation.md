@@ -5,7 +5,7 @@ Uses SSL
 # Routes
 ## API
 We have two routes for the API
-* api/hospital - returns a json with all hospitals, their locations and all attribute of the latest year
+* api/hospitals - returns a json with all hospitals, their locations and all attribute of the latest year
 * api/attributeTypes - returns a json with two arrays: one with all numeric attribute types and the other with all string attribute types
 ## API JSONs
 ###api/hospitals
